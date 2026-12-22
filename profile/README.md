@@ -14,6 +14,7 @@
 
 ## 底层网络通信
 
+- [NewLife.Net](https://github.com/AboutNetworking/NewLife.Net)　.NET 网络通信框架
 - [uSockets](https://github.com/AboutNetworking/uSockets)　跨平台异步网络与事件处理
 - [znet](https://github.com/AboutNetworking/znet)　轻量级 C 网络库
 - [netty](https://github.com/AboutNetworking/netty)　Java 异步事件驱动网络框架
@@ -22,6 +23,7 @@
 
 ## 实时通信与 RPC
 
+- [confluent-kafka-dotnet](https://github.com/AboutNetworking/confluent-kafka-dotnet)　Apache Kafka 的 .NET 客户端
 - [icerpc-csharp](https://github.com/AboutNetworking/icerpc-csharp)　支持 QUIC 和双向流的 C# RPC 框架
 - [MagicOnion](https://github.com/AboutNetworking/MagicOnion)　基于 gRPC 的 .NET 实时通信框架，支持 Unity
 - [socket.io](https://github.com/AboutNetworking/socket.io)　基于事件的双向实时通信
@@ -40,4 +42,5 @@
 
 ## 网络穿透与转发
 
+- [titanium-web-proxy](https://github.com/AboutNetworking/titanium-web-proxy)　C# HTTP 与 HTTPS 代理库
 - [natpass](https://github.com/AboutNetworking/natpass)　内网穿透与远程开发
