@@ -1,8 +1,8 @@
 # 网络协议与通信框架
 
-按用途查找通用通信库、协议实现与网络工具。如需 Unity 专用组件或完整服务器工程，可从下方的专题入口继续查找。
+通用网络协议、RPC、消息队列、可靠传输与网络工具。Unity 联机组件见 AboutUnityNetworking，服务端工程见 AboutServer。
 
-[查看全部仓库](https://github.com/orgs/AboutNetworking/repositories) · [Unity 网络通信](https://github.com/AboutUnityNetworking) · [游戏服务端与网络](https://github.com/AboutServer)
+[查看全部仓库](https://github.com/orgs/AboutNetworking/repositories) · [Unity 网络通信](https://github.com/AboutUnityNetworking) · [服务端框架与后端组件](https://github.com/AboutServer)
 
 ## 可靠传输与 KCP
 
