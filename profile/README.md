@@ -38,7 +38,7 @@
 
 - [dotnet-rest-client](https://github.com/AboutNetworking/dotnet-rest-client)　.NET REST 客户端
 - [RtspClientSharp](https://github.com/AboutNetworking/RtspClientSharp)　C# RTSP 客户端
-- [MailKit](https://github.com/AboutNetworking/MailKit)　支持 IMAP、POP3 和 SMTP 的 .NET 邮件库
+- [MailKit](https://github.com/AboutNetworking/MailKit)　支持 IMAP、POP3 和 SMTP 的 .NET 邮件库，跟踪上游 master 分支。
 
 ## 网络穿透与转发
 
